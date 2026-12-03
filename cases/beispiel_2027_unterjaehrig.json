@@ -1,0 +1,2053 @@
+{
+ "name": "Beispielfall 2027 unterjährig (Wegzug 30.09.2027), maximal, fiktive Personen",
+ "output_name": "STE2027_Beispiel_unterjaehrig",
+ "geometry": "forms/SO2027_VA/geom.json",
+ "model_dir": "model",
+ "hands": {
+  "S": {
+   "style": 0,
+   "seeds": [
+    24,
+    25,
+    26
+   ],
+   "text_cap_mm": 2.75,
+   "comb_cap_mm": 3.1,
+   "small_cap_mm": 2.6
+  },
+  "A": {
+   "style": 5,
+   "seeds": [
+    34,
+    35,
+    36
+   ],
+   "text_cap_mm": 2.6,
+   "comb_cap_mm": 3.0,
+   "small_cap_mm": 2.5
+  }
+ },
+ "default_hand": "S",
+ "page_hand": {
+  "131": "A",
+  "136": "A",
+  "190": "A",
+  "134": "A"
+ },
+ "ink_rgb": [
+  28,
+  48,
+  128
+ ],
+ "duplex": true,
+ "forms": [
+  {
+   "id": "110",
+   "pdf": "forms/SO2027_VA/110.pdf",
+   "pages": 4,
+   "a3_pdf": "forms/SO2027_VA/110_a3.pdf",
+   "imposition": [
+    [
+     3,
+     0
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "overlay_pdf": null
+  },
+  {
+   "id": "160",
+   "pdf": "forms/SO2027_VA/160.pdf",
+   "pages": 4,
+   "a3_pdf": "forms/SO2027_VA/160_a3.pdf",
+   "imposition": [
+    [
+     3,
+     0
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "163",
+   "pdf": "forms/SO2027_VA/163.pdf",
+   "pages": 4,
+   "a3_pdf": "forms/SO2027_VA/163_a3.pdf",
+   "imposition": [
+    [
+     3,
+     0
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "130",
+   "pdf": "forms/SO2027_VA/130.pdf",
+   "pages": 2
+  },
+  {
+   "id": "131",
+   "pdf": "forms/SO2027_VA/131.pdf",
+   "pages": 2
+  },
+  {
+   "id": "134",
+   "pdf": "forms/SO2027_VA/134.pdf",
+   "pages": 1
+  },
+  {
+   "id": "136",
+   "pdf": "forms/SO2027_VA/136.pdf",
+   "pages": 3
+  },
+  {
+   "id": "137",
+   "pdf": "forms/SO2027_VA/137.pdf",
+   "pages": 2
+  },
+  {
+   "id": "184",
+   "pdf": "forms/SO2027_VA/184.pdf",
+   "pages": 2
+  },
+  {
+   "id": "185",
+   "pdf": "forms/SO2027_VA/185.pdf",
+   "pages": 2
+  },
+  {
+   "id": "190",
+   "pdf": "forms/SO2027_VA/190.pdf",
+   "pages": 2
+  }
+ ],
+ "reroll": {},
+ "pages": {
+  "110/0": [
+   {
+    "op": "cs",
+    "items": [
+     [
+      0,
+      0,
+      "010127"
+     ],
+     [
+      1,
+      0,
+      "300927"
+     ],
+     [
+      2,
+      0,
+      "CH9300762011623852957"
+     ],
+     [
+      3,
+      0,
+      "0320001754"
+     ],
+     [
+      3,
+      1,
+      "0310007240"
+     ]
+    ]
+   },
+   {
+    "op": "fs",
+    "items": [
+     [
+      4,
+      "07.05.1979"
+     ],
+     [
+      5,
+      "19.11.1983"
+     ],
+     [
+      7,
+      "Software-Architekt"
+     ],
+     [
+      8,
+      "Physiotherapeutin"
+     ],
+     [
+      9,
+      "Tschudin Medical AG"
+     ],
+     [
+      10,
+      "Physio Weissenstein GmbH"
+     ],
+     [
+      11,
+      "Bern"
+     ],
+     [
+      12,
+      "Grenchen"
+     ],
+     [
+      13,
+      "d.frey@example.com"
+     ],
+     [
+      14,
+      "Wegzug nach Portugal (Lissabon) per 30.09.2027. Eigentumswohnung Musterstrasse 12 per"
+     ],
+     [
+      15,
+      "30.09.2027 verkauft. Vertreter in der Schweiz: Frey Martin, Musterweg 8, 4500 Solothurn."
+     ]
+    ]
+   },
+   {
+    "op": "cb",
+    "i": 1
+   }
+  ],
+  "110/1": [
+   {
+    "op": "amounts",
+    "values": {
+     "100": 96750,
+     "101": 41400,
+     "111": 2250,
+     "300": 2636,
+     "320": 5850,
+     "400": 148886
+    },
+    "col": "main"
+   },
+   {
+    "op": "amounts",
+    "values": {
+     "410": [
+      148886,
+      148886
+     ],
+     "430": [
+      10424,
+      14708
+     ],
+     "499": [
+      159310,
+      163594
+     ]
+    }
+   }
+  ],
+  "110/2": [
+   {
+    "op": "amounts",
+    "values": {
+     "500": [
+      7138,
+      6338
+     ],
+     "501": [
+      4935,
+      4575
+     ],
+     "510": [
+      6135,
+      6135
+     ],
+     "530": [
+      7373,
+      7373
+     ],
+     "531": [
+      7373,
+      7373
+     ],
+     "532": [
+      3000,
+      3000
+     ],
+     "540": [
+      4950,
+      4350
+     ],
+     "550": [
+      20000,
+      20000
+     ],
+     "560": [
+      285,
+      285
+     ],
+     "570": [
+      5910,
+      5910
+     ],
+     "585": [
+      300,
+      300
+     ],
+     "590": [
+      7000,
+      7000
+     ],
+     "595": [
+      750,
+      10575
+     ]
+    }
+   },
+   {
+    "op": "amounts",
+    "values": {
+     "599": [
+      75149,
+      83214
+     ],
+     "600": [
+      159310,
+      163594
+     ],
+     "605": [
+      75149,
+      83214
+     ],
+     "609": [
+      84161,
+      80380
+     ],
+     "610": [
+      1000,
+      1000
+     ],
+     "620": [
+      6272,
+      6461
+     ],
+     "629": [
+      76889,
+      72919
+     ],
+     "630": [
+      18600,
+      13600
+     ],
+     "635": [
+      2100,
+      6800
+     ],
+     "690": [
+      56189,
+      49719
+     ],
+     "699": [
+      56189,
+      49719
+     ]
+    }
+   },
+   {
+    "op": "amounts",
+    "values": {
+     "650": 2800
+    },
+    "col": "main"
+   }
+  ],
+  "110/3": [
+   {
+    "op": "amounts",
+    "values": {
+     "700": 360620,
+     "710": 31200,
+     "730": 594,
+     "740": 9850,
+     "799": 402264,
+     "800": 25000,
+     "900": 377264,
+     "910": 100000,
+     "930": 60000,
+     "990": 217264,
+     "999": 217264
+    },
+    "col": "main"
+   },
+   {
+    "op": "fs",
+    "items": [
+     [
+      0,
+      "Helvetia Leben"
+     ],
+     [
+      1,
+      "2015"
+     ],
+     [
+      2,
+      "2040"
+     ],
+     [
+      3,
+      "80'000",
+      "r"
+     ],
+     [
+      4,
+      "31'200",
+      "r"
+     ],
+     [
+      25,
+      "31'200",
+      "r"
+     ],
+     [
+      26,
+      "Skoda Octavia"
+     ],
+     [
+      27,
+      "38'000",
+      "r"
+     ],
+     [
+      28,
+      "2022"
+     ],
+     [
+      32,
+      "Ethereum 2.5 ETH (ertragslos), Bargeld"
+     ]
+    ]
+   },
+   {
+    "op": "ort_datum",
+    "text": "Lissabon, 12.11.2027",
+    "key": "od110"
+   },
+   {
+    "op": "signature",
+    "person": 1,
+    "text": "DFrey",
+    "seed": 43,
+    "style": 9
+   },
+   {
+    "op": "signature",
+    "person": 2,
+    "hand": "A",
+    "text": "NFrey",
+    "seed": 59,
+    "style": 7
+   }
+  ],
+  "160/0": [
+   {
+    "op": "after_word",
+    "word": "PersID",
+    "text": "99000301",
+    "dx_px": 60,
+    "dy_px": -6,
+    "key": "wv_persid"
+   },
+   {
+    "op": "lines",
+    "x_px": 1365,
+    "y_px": 735,
+    "dy_px": 56,
+    "texts": [
+     "Frey Daniel und Nora",
+     "Musterstrasse 12",
+     "4512 Bellach"
+    ],
+    "key": "wv_adr"
+   },
+   {
+    "op": "fs",
+    "items": [
+     [
+      0,
+      "Bellach"
+     ],
+     [
+      1,
+      "Bellach"
+     ]
+    ]
+   },
+   {
+    "op": "at",
+    "x_px": 1318,
+    "y_px": 1378,
+    "text": "SO",
+    "key": "wv_kt1"
+   },
+   {
+    "op": "at",
+    "x_px": 2272,
+    "y_px": 1378,
+    "text": "SO",
+    "key": "wv_kt2"
+   },
+   {
+    "op": "amounts",
+    "values": {
+     "7000": 360620,
+     "7001": 2928889,
+     "7009": 3289509,
+     "7010": 1644755,
+     "3000": 2317,
+     "3001": 319,
+     "3009": 2636,
+     "3011": 6,
+     "3012": 45
+    },
+    "col": "main"
+   },
+   {
+    "op": "chf_rp",
+    "z": "3010",
+    "value": "810.95",
+    "key": "wv3010"
+   }
+  ],
+  "160/1": [
+   {
+    "op": "wv_rows",
+    "right_page": "160/2",
+    "key": "wv",
+    "rows": [
+     {
+      "bezeichnung": "Valiant Privat Daniel",
+      "steuerwert": 18420,
+      "B": 4
+     },
+     {
+      "bezeichnung": "Valiant Sparkonto Nora",
+      "verfall": "300927",
+      "steuerwert": 0,
+      "A": 512
+     },
+     {
+      "bezeichnung": "Jugendsparkonto Lina",
+      "steuerwert": 3940,
+      "B": 9
+     },
+     {
+      "bezeichnung": "Jugendsparkonto Noel",
+      "steuerwert": 2210,
+      "B": 5
+     },
+     {
+      "bezeichnung": "Millennium BCP Lissabon",
+      "eroeffnung": "010927",
+      "steuerwert": 268800,
+      "B": 0
+     },
+     {
+      "bezeichnung": "Swiss Re AG N",
+      "nennwert": "60",
+      "valor": "12688156",
+      "steuerwert": 7380,
+      "A": 414
+     },
+     {
+      "bezeichnung": "Roche Holding GS",
+      "nennwert": "30",
+      "valor": "1203204",
+      "steuerwert": 8460,
+      "A": 291
+     },
+     {
+      "bezeichnung": "Swisscom AG N",
+      "nennwert": "50",
+      "valor": "1213853",
+      "steuerwert": 26950,
+      "A": 1100
+     },
+     {
+      "bezeichnung": "Depotgebühren Valiant",
+      "vvk": 285
+     }
+    ]
+   }
+  ],
+  "160/2": [
+   {
+    "op": "wv_line",
+    "row": 25,
+    "column": "steuerwert",
+    "value": 24460,
+    "key": "wv_da1sw"
+   },
+   {
+    "op": "wv_line",
+    "row": 25,
+    "column": "B",
+    "value": 301,
+    "key": "wv_da1b"
+   },
+   {
+    "op": "wv_total",
+    "z": "7020",
+    "column": "steuerwert",
+    "value": 360620,
+    "key": "wv_7020"
+   },
+   {
+    "op": "wv_total",
+    "z": "3016",
+    "column": "A",
+    "value": 2317,
+    "key": "wv_3015"
+   },
+   {
+    "op": "wv_total",
+    "z": "3016",
+    "column": "B",
+    "value": 319,
+    "key": "wv_3016"
+   },
+   {
+    "op": "wv_line",
+    "row": 28,
+    "column": "vvk",
+    "value": 285,
+    "key": "wv_vvk"
+   }
+  ],
+  "160/3": [
+   {
+    "op": "cb",
+    "i": [
+     0,
+     5
+    ]
+   },
+   {
+    "op": "cs",
+    "items": [
+     [
+      0,
+      0,
+      "0302"
+     ],
+     [
+      0,
+      1,
+      20000,
+      "amt"
+     ]
+    ]
+   },
+   {
+    "op": "fs",
+    "items": [
+     [
+      1,
+      "Frey Martin und Ruth, Musterweg 8, 4500 Solothurn (Eltern von Daniel)"
+     ]
+    ]
+   },
+   {
+    "op": "ort_datum",
+    "text": "Lissabon, 12.11.2027",
+    "key": "od160"
+   },
+   {
+    "op": "signature",
+    "person": 1,
+    "text": "DFrey",
+    "seed": 43,
+    "style": 9
+   },
+   {
+    "op": "signature",
+    "person": 2,
+    "hand": "A",
+    "text": "NFrey",
+    "seed": 59,
+    "style": 7
+   }
+  ],
+  "163/0": [
+   {
+    "op": "fs",
+    "items": [
+     [
+      0,
+      "99000301"
+     ],
+     [
+      1,
+      "Bellach"
+     ],
+     [
+      2,
+      "Frey"
+     ],
+     [
+      3,
+      "Daniel"
+     ],
+     [
+      4,
+      "Frey"
+     ],
+     [
+      5,
+      "Nora"
+     ]
+    ]
+   },
+   {
+    "op": "cb",
+    "i": [
+     0,
+     6,
+     12
+    ]
+   },
+   {
+    "op": "ort_datum",
+    "text": "Lissabon, 12.11.2027",
+    "key": "od163"
+   },
+   {
+    "op": "signature",
+    "person": 1,
+    "text": "DFrey",
+    "seed": 43,
+    "style": 9
+   },
+   {
+    "op": "signature",
+    "person": 2,
+    "hand": "A",
+    "text": "NFrey",
+    "seed": 59,
+    "style": 7
+   }
+  ],
+  "163/1": [
+   {
+    "op": "cs",
+    "items": [
+     [
+      0,
+      0,
+      "US"
+     ],
+     [
+      0,
+      1,
+      "45",
+      "r"
+     ],
+     [
+      0,
+      2,
+      "908440",
+      "r"
+     ],
+     [
+      0,
+      3,
+      "Apple Inc"
+     ],
+     [
+      1,
+      0,
+      "NL"
+     ],
+     [
+      1,
+      1,
+      "12",
+      "r"
+     ],
+     [
+      1,
+      2,
+      "243358",
+      "r"
+     ],
+     [
+      1,
+      3,
+      "ASML Holding NV"
+     ],
+     [
+      2,
+      0,
+      "DE"
+     ],
+     [
+      2,
+      1,
+      "40",
+      "r"
+     ],
+     [
+      2,
+      2,
+      "827766",
+      "r"
+     ],
+     [
+      2,
+      3,
+      "Siemens AG"
+     ]
+    ]
+   }
+  ],
+  "163/2": [
+   {
+    "op": "cs",
+    "items": [
+     [
+      0,
+      1,
+      9180,
+      "amt"
+     ],
+     [
+      0,
+      2,
+      41,
+      "amt"
+     ],
+     [
+      0,
+      3,
+      "15",
+      "r"
+     ],
+     [
+      0,
+      4,
+      6,
+      "amt"
+     ],
+     [
+      0,
+      5,
+      6,
+      "amt"
+     ],
+     [
+      1,
+      1,
+      7920,
+      "amt"
+     ],
+     [
+      1,
+      2,
+      74,
+      "amt"
+     ],
+     [
+      1,
+      3,
+      "15",
+      "r"
+     ],
+     [
+      1,
+      4,
+      11,
+      "amt"
+     ],
+     [
+      2,
+      1,
+      7360,
+      "amt"
+     ],
+     [
+      2,
+      2,
+      186,
+      "amt"
+     ],
+     [
+      2,
+      3,
+      "15",
+      "r"
+     ],
+     [
+      2,
+      4,
+      28,
+      "amt"
+     ],
+     [
+      33,
+      0,
+      24460,
+      "amt"
+     ],
+     [
+      33,
+      1,
+      301,
+      "amt"
+     ],
+     [
+      33,
+      2,
+      45,
+      "amt"
+     ],
+     [
+      33,
+      3,
+      6,
+      "amt"
+     ]
+    ]
+   }
+  ],
+  "130/0": [
+   {
+    "op": "fs",
+    "items": [
+     [
+      0,
+      "Frey"
+     ],
+     [
+      1,
+      "Daniel"
+     ],
+     [
+      2,
+      "Musterstrasse 12"
+     ],
+     [
+      3,
+      "4512 Bellach"
+     ]
+    ]
+   },
+   {
+    "op": "cs",
+    "items": [
+     [
+      0,
+      0,
+      "100",
+      "r"
+     ],
+     [
+      1,
+      0,
+      "32",
+      "r"
+     ]
+    ],
+    "size": "small"
+   },
+   {
+    "op": "amounts",
+    "values": {
+     "5000": [
+      2750,
+      2750
+     ],
+     "5001": [
+      525,
+      525
+     ],
+     "5009": [
+      3275,
+      2475
+     ],
+     "5010": [
+      960,
+      960
+     ],
+     "5040": [
+      2903,
+      2903
+     ],
+     "5049": [
+      7138,
+      6338
+     ]
+    }
+   }
+  ],
+  "131/0": [
+   {
+    "op": "fs",
+    "items": [
+     [
+      0,
+      "Frey"
+     ],
+     [
+      1,
+      "Nora"
+     ],
+     [
+      2,
+      "Musterstrasse 12"
+     ],
+     [
+      3,
+      "4512 Bellach"
+     ]
+    ]
+   },
+   {
+    "op": "cs",
+    "items": [
+     [
+      0,
+      0,
+      "60",
+      "r"
+     ]
+    ],
+    "size": "small"
+   },
+   {
+    "op": "xat",
+    "at": [
+     [
+      1954,
+      637
+     ],
+     [
+      1990,
+      637
+     ],
+     [
+      2033,
+      637
+     ]
+    ],
+    "size_mm": 1.9
+   },
+   {
+    "op": "cb",
+    "i": 0
+   },
+   {
+    "op": "amounts",
+    "values": {
+     "5052": [
+      2835,
+      2835
+     ],
+     "5059": [
+      2835,
+      2475
+     ],
+     "5090": [
+      1500,
+      1500
+     ],
+     "5095": [
+      600,
+      600
+     ],
+     "5099": [
+      4935,
+      4575
+     ]
+    }
+   }
+  ],
+  "131/1": [
+   {
+    "op": "f",
+    "i": 0,
+    "text": "Volkshochschule Solothurn (Kurse Rückengymnastik)"
+   },
+   {
+    "op": "cs",
+    "items": [
+     [
+      0,
+      0,
+      2250,
+      "amt"
+     ],
+     [
+      7,
+      1,
+      2835,
+      "amt"
+     ]
+    ]
+   },
+   {
+    "op": "amounts",
+    "values": {
+     "1111": 2250,
+     "5053": 2835
+    },
+    "col": "main"
+   },
+   {
+    "op": "fs",
+    "items": [
+     [
+      6,
+      "Grenchen, Praxis Weissenstein"
+     ],
+     [
+      7,
+      "01.01."
+     ],
+     [
+      8,
+      "30.09."
+     ],
+     [
+      9,
+      "3'780",
+      "r"
+     ]
+    ]
+   },
+   {
+    "op": "cs",
+    "items": [
+     [
+      7,
+      0,
+      105,
+      "amt",
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      7,
+      0,
+      36,
+      "amt",
+      [
+       3,
+       6
+      ]
+     ]
+    ],
+    "size": "small"
+   },
+   {
+    "op": "at",
+    "x_px": 2040,
+    "y_px": 1150,
+    "text": "0.75",
+    "align": "right",
+    "max_w_mm": 7,
+    "key": "kmansatz"
+   }
+  ],
+  "134/0": [
+   {
+    "op": "fs",
+    "items": [
+     [
+      0,
+      "Frey"
+     ],
+     [
+      1,
+      "Daniel"
+     ],
+     [
+      2,
+      "Frey"
+     ],
+     [
+      3,
+      "Nora"
+     ]
+    ]
+   },
+   {
+    "op": "fs",
+    "items": [
+     [
+      4,
+      "16.01.27"
+     ],
+     [
+      5,
+      "Zertifikat Cloud Architecture, Bern"
+     ],
+     [
+      6,
+      "05.03.27"
+     ],
+     [
+      7,
+      "Weiterbildung Manuelle Therapie, Zürich"
+     ]
+    ]
+   },
+   {
+    "op": "cs",
+    "items": [
+     [
+      0,
+      0,
+      2200,
+      "amt"
+     ],
+     [
+      1,
+      1,
+      4800,
+      "amt"
+     ],
+     [
+      18,
+      0,
+      2200,
+      "amt"
+     ],
+     [
+      18,
+      1,
+      4800,
+      "amt"
+     ],
+     [
+      20,
+      0,
+      2200,
+      "amt"
+     ],
+     [
+      20,
+      1,
+      4800,
+      "amt"
+     ],
+     [
+      21,
+      0,
+      2200,
+      "amt"
+     ],
+     [
+      21,
+      1,
+      4800,
+      "amt"
+     ],
+     [
+      22,
+      0,
+      4800,
+      "amt"
+     ],
+     [
+      23,
+      0,
+      7000,
+      "amt"
+     ],
+     [
+      24,
+      0,
+      2200,
+      "amt"
+     ],
+     [
+      24,
+      1,
+      4800,
+      "amt"
+     ],
+     [
+      25,
+      0,
+      4800,
+      "amt"
+     ],
+     [
+      26,
+      0,
+      7000,
+      "amt"
+     ]
+    ]
+   }
+  ],
+  "136/0": [
+   {
+    "op": "fs",
+    "items": [
+     [
+      0,
+      "Mensah"
+     ],
+     [
+      1,
+      "Lina"
+     ],
+     [
+      2,
+      "Oberstufe Bellach"
+     ],
+     [
+      3,
+      "Mensah Kofi, Musterweg 21, 2540 Grenchen, 03.02.1980"
+     ],
+     [
+      4,
+      "Frey"
+     ],
+     [
+      5,
+      "Noel"
+     ],
+     [
+      6,
+      "Primarschule Bellach"
+     ]
+    ]
+   },
+   {
+    "op": "cs",
+    "items": [
+     [
+      0,
+      0,
+      "240314"
+     ],
+     [
+      8,
+      0,
+      5850,
+      "amt"
+     ],
+     [
+      9,
+      0,
+      "110619"
+     ],
+     [
+      12,
+      0,
+      6480,
+      "amt"
+     ],
+     [
+      13,
+      0,
+      570,
+      "amt"
+     ],
+     [
+      15,
+      0,
+      5910,
+      "amt"
+     ],
+     [
+      15,
+      1,
+      5910,
+      "amt"
+     ],
+     [
+      15,
+      2,
+      5910,
+      "amt"
+     ]
+    ]
+   },
+   {
+    "op": "cb",
+    "i": [
+     0,
+     13
+    ]
+   }
+  ],
+  "136/2": [
+   {
+    "op": "fs",
+    "items": [
+     [
+      0,
+      "Frey"
+     ],
+     [
+      1,
+      "Heidi"
+     ],
+     [
+      2,
+      "Musterweg 44, 4500 Solothurn"
+     ]
+    ]
+   },
+   {
+    "op": "cs",
+    "items": [
+     [
+      0,
+      0,
+      "120449"
+     ],
+     [
+      0,
+      1,
+      4500,
+      "amt"
+     ]
+    ]
+   },
+   {
+    "op": "cb",
+    "i": [
+     1
+    ]
+   }
+  ],
+  "137/0": [
+   {
+    "op": "fs",
+    "items": [
+     [
+      0,
+      "Frey"
+     ],
+     [
+      1,
+      "Daniel"
+     ],
+     [
+      2,
+      "Frey"
+     ],
+     [
+      3,
+      "Nora"
+     ]
+    ]
+   },
+   {
+    "op": "amounts",
+    "values": {
+     "5401": 13860,
+     "5404": 526,
+     "5409": 14386,
+     "5419": 14386
+    },
+    "col": "main"
+   },
+   {
+    "op": "cb",
+    "i": 0
+   },
+   {
+    "op": "amounts",
+    "values": {
+     "5420": [
+      3900,
+      2775
+     ],
+     "5422": [
+      1050,
+      1050
+     ],
+     "5429": [
+      4950,
+      4350
+     ],
+     "5499": [
+      4950,
+      4350
+     ]
+    }
+   },
+   {
+    "op": "amounts",
+    "values": {
+     "5423": 525
+    },
+    "col": "main"
+   }
+  ],
+  "137/1": [
+   {
+    "op": "fs",
+    "items": [
+     [
+      0,
+      "Frey"
+     ],
+     [
+      1,
+      "Daniel"
+     ],
+     [
+      2,
+      "Frey"
+     ],
+     [
+      3,
+      "Nora"
+     ]
+    ]
+   },
+   {
+    "op": "cs",
+    "items": [
+     [
+      0,
+      0,
+      7373,
+      "amt"
+     ],
+     [
+      0,
+      1,
+      7373,
+      "amt"
+     ],
+     [
+      1,
+      0,
+      7373,
+      "amt"
+     ],
+     [
+      1,
+      1,
+      7373,
+      "amt"
+     ],
+     [
+      2,
+      0,
+      "2025"
+     ],
+     [
+      2,
+      1,
+      3000,
+      "amt"
+     ],
+     [
+      7,
+      0,
+      3000,
+      "amt"
+     ]
+    ]
+   }
+  ],
+  "184/0": [
+   {
+    "op": "fs",
+    "items": [
+     [
+      0,
+      "Frey"
+     ],
+     [
+      1,
+      "Daniel"
+     ],
+     [
+      2,
+      "Frey"
+     ],
+     [
+      3,
+      "Nora"
+     ]
+    ]
+   },
+   {
+    "op": "fs",
+    "items": [
+     [
+      4,
+      "Valiant Bank AG, 3001 Bern (Hypothek, zurückbezahlt 30.09.2027)"
+     ],
+     [
+      5,
+      "Frey Martin, Musterweg 8, 4500 Solothurn (Darlehen)"
+     ]
+    ]
+   },
+   {
+    "op": "cs",
+    "items": [
+     [
+      0,
+      0,
+      0,
+      "amt"
+     ],
+     [
+      0,
+      1,
+      5760,
+      "amt"
+     ],
+     [
+      1,
+      0,
+      25000,
+      "amt"
+     ],
+     [
+      1,
+      1,
+      375,
+      "amt"
+     ],
+     [
+      13,
+      0,
+      25000,
+      "amt"
+     ],
+     [
+      13,
+      1,
+      6135,
+      "amt"
+     ]
+    ]
+   }
+  ],
+  "184/1": [
+   {
+    "op": "fs",
+    "items": [
+     [
+      0,
+      "Frey"
+     ],
+     [
+      1,
+      "Daniel"
+     ],
+     [
+      2,
+      "Frey"
+     ],
+     [
+      3,
+      "Nora"
+     ]
+    ]
+   },
+   {
+    "op": "fs",
+    "items": [
+     [
+      4,
+      "10.02.27"
+     ],
+     [
+      5,
+      "Ärzte ohne Grenzen, Genf"
+     ],
+     [
+      6,
+      "08.05.27"
+     ],
+     [
+      7,
+      "Pro Juventute, Zürich"
+     ],
+     [
+      8,
+      "19.08.27"
+     ],
+     [
+      9,
+      "Schweizer Berghilfe, Adliswil"
+     ],
+     [
+      40,
+      "15.03.27"
+     ],
+     [
+      41,
+      "GLP Kanton Solothurn, Solothurn"
+     ]
+    ]
+   },
+   {
+    "op": "cs",
+    "items": [
+     [
+      0,
+      0,
+      300,
+      "amt"
+     ],
+     [
+      1,
+      0,
+      200,
+      "amt"
+     ],
+     [
+      2,
+      0,
+      500,
+      "amt"
+     ],
+     [
+      18,
+      0,
+      1000,
+      "amt"
+     ],
+     [
+      19,
+      0,
+      300,
+      "amt"
+     ],
+     [
+      26,
+      0,
+      300,
+      "amt"
+     ]
+    ]
+   }
+  ],
+  "185/0": [
+   {
+    "op": "fs",
+    "items": [
+     [
+      0,
+      "Frey Daniel und Nora, je zur Hälfte"
+     ],
+     [
+      2,
+      "Musterstrasse 12"
+     ]
+    ]
+   },
+   {
+    "op": "cs",
+    "items": [
+     [
+      0,
+      0,
+      "Bellach"
+     ],
+     [
+      0,
+      1,
+      "SO"
+     ],
+     [
+      1,
+      0,
+      "2381"
+     ],
+     [
+      1,
+      1,
+      "2008"
+     ],
+     [
+      3,
+      0,
+      "3009"
+     ],
+     [
+      13,
+      0,
+      "10"
+     ],
+     [
+      13,
+      1,
+      "02"
+     ]
+    ]
+   },
+   {
+    "op": "cb",
+    "i": [
+     7
+    ]
+   },
+   {
+    "op": "amounts",
+    "values": {
+     "7500": 228000,
+     "7509": 228000,
+     "7519": 228000
+    },
+    "col": "main"
+   },
+   {
+    "op": "amounts",
+    "values": {
+     "4300": [
+      17134,
+      21418
+     ],
+     "4309": [
+      17134,
+      21418
+     ],
+     "4319": [
+      17134,
+      21418
+     ],
+     "4329": [
+      17134,
+      21418
+     ],
+     "4335": [
+      6710,
+      6710
+     ],
+     "4339": [
+      10424,
+      14708
+     ]
+    }
+   }
+  ],
+  "185/1": [
+   {
+    "op": "fs",
+    "items": [
+     [
+      39,
+      "21.01.27"
+     ],
+     [
+      40,
+      "Elektro Studer AG, Bellach"
+     ],
+     [
+      41,
+      "Ersatz Geschirrspüler"
+     ],
+     [
+      42,
+      "03.03.27"
+     ],
+     [
+      43,
+      "STWEG Musterstrasse 12"
+     ],
+     [
+      44,
+      "Einlage Erneuerungsfonds"
+     ],
+     [
+      45,
+      "14.05.27"
+     ],
+     [
+      46,
+      "Sanitär Kunz AG, Solothurn"
+     ],
+     [
+      47,
+      "Ersatz Armaturen Bad"
+     ],
+     [
+      48,
+      "30.06.27"
+     ],
+     [
+      49,
+      "Immo Verwaltung Muster AG, Solothurn"
+     ],
+     [
+      50,
+      "Verwaltungskosten STWE"
+     ]
+    ]
+   },
+   {
+    "op": "cs",
+    "items": [
+     [
+      9,
+      0,
+      1650,
+      "amt"
+     ],
+     [
+      10,
+      0,
+      1800,
+      "amt"
+     ],
+     [
+      11,
+      0,
+      980,
+      "amt"
+     ],
+     [
+      12,
+      0,
+      1350,
+      "amt"
+     ]
+    ]
+   },
+   {
+    "op": "amounts",
+    "values": {
+     "4360": 5780,
+     "4369": 5780,
+     "4370": 420,
+     "4375": 510,
+     "4399": 6710
+    },
+    "col": "main"
+   }
+  ],
+  "190/1": [
+   {
+    "op": "fs",
+    "items": [
+     [
+      0,
+      "Frey"
+     ],
+     [
+      1,
+      "Daniel"
+     ],
+     [
+      2,
+      "Frey"
+     ],
+     [
+      3,
+      "Nora"
+     ]
+    ]
+   },
+   {
+    "op": "fs",
+    "items": [
+     [
+      4,
+      "Frey"
+     ],
+     [
+      5,
+      "Daniel"
+     ],
+     [
+      6,
+      "Bellach"
+     ],
+     [
+      7,
+      "Frey"
+     ],
+     [
+      8,
+      "Nora"
+     ],
+     [
+      9,
+      "Bellach"
+     ],
+     [
+      10,
+      "Mensah"
+     ],
+     [
+      11,
+      "Lina"
+     ],
+     [
+      12,
+      "Bellach"
+     ],
+     [
+      13,
+      "Zahnarzt Dr. Meier, Bellach (Nora)"
+     ],
+     [
+      14,
+      "Kieferorthopädie Lina, Dr. Roth, Solothurn"
+     ],
+     [
+      15,
+      "Franchise und Selbstbehalte KK"
+     ],
+     [
+      16,
+      "Brille Daniel, Optik Gerber, Solothurn"
+     ]
+    ]
+   },
+   {
+    "op": "amounts",
+    "values": {
+     "6200": 3250,
+     "6201": 4900,
+     "6202": 2840,
+     "6203": 690,
+     "6209": 11680,
+     "6210": 1200,
+     "6219": 1200,
+     "6220": 11680,
+     "6225": 1200,
+     "6229": 10480
+    },
+    "col": "main"
+   },
+   {
+    "op": "amounts",
+    "values": {
+     "6230": [
+      10480,
+      10480
+     ],
+     "6235": [
+      4208,
+      4019
+     ],
+     "6239": [
+      6272,
+      6461
+     ]
+    }
+   }
+  ]
+ }
+}

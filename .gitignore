@@ -1,0 +1,8 @@
+out/
+__pycache__/
+*.pkl
+forms/*/check/
+# Personendaten und ABN nie versionieren (DATENSCHUTZ.md)
+cases/local/
+*ABN*.pdf
+*_abn*.pdf

@@ -1,0 +1,561 @@
+{
+  "name": "Beispielfall 2025 ledig, fiktive Person (Beträge aus einer eTax-Testerklärung übernommen)",
+  "output_name": "STE2025_Beispiel_ledig",
+  "geometry": "forms/SO2025/geom.json",
+  "model_dir": "model",
+  "hand": {
+    "style": 0,
+    "seeds": [
+      21,
+      22,
+      23
+    ],
+    "text_cap_mm": 2.75,
+    "comb_cap_mm": 3.1,
+    "small_cap_mm": 2.6
+  },
+  "ink_rgb": [
+    28,
+    48,
+    128
+  ],
+  "duplex": true,
+  "forms": [
+    {
+      "id": "110",
+      "pdf": "forms/SO2025/110.pdf",
+      "pages": 4,
+      "a3_pdf": "forms/SO2025/110_a3.pdf",
+      "imposition": [
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "160",
+      "pdf": "forms/SO2025/160.pdf",
+      "pages": 4,
+      "a3_pdf": "forms/SO2025/160_a3.pdf",
+      "imposition": [
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "130",
+      "pdf": "forms/SO2025/130.pdf",
+      "pages": 2
+    },
+    {
+      "id": "137",
+      "pdf": "forms/SO2025/137.pdf",
+      "pages": 1
+    },
+    {
+      "id": "190",
+      "pdf": "forms/SO2025/190.pdf",
+      "pages": 2
+    }
+  ],
+  "reroll": {
+    "b_ort/1.0": 2,
+    "adr2/1.0": 2,
+    "wv_adr1/1.0": 1,
+    "wv4/bez/9": 3,
+    "wv5/bez/9": 3,
+    "wv_ortdatum/0.0": 1
+  },
+  "pages": {
+    "110/0": [
+      {
+        "op": "field",
+        "label": "PersID",
+        "text": "99000101",
+        "key": "persid"
+      },
+      {
+        "op": "field",
+        "label": "AHV-Nr.",
+        "text": "756.0000.0101.05",
+        "key": "ahv"
+      },
+      {
+        "op": "field",
+        "label": "Geburtsdatum",
+        "text": "03.06.1991",
+        "max_width_px": 330,
+        "key": "geb"
+      },
+      {
+        "op": "check",
+        "label": "ledig",
+        "key": "zivil"
+      },
+      {
+        "op": "field",
+        "label": "Arbeitgeber",
+        "text": "Bank Muster AG",
+        "key": "ag"
+      },
+      {
+        "op": "field",
+        "label": "Arbeitsort",
+        "text": "Basel",
+        "key": "ao"
+      },
+      {
+        "op": "comb_row",
+        "row": 0,
+        "text": "CH93 0076 2011 6238 5295 7",
+        "strip_spaces": true,
+        "key": "iban"
+      },
+      {
+        "op": "lines",
+        "x_px": 1356,
+        "y_px": 735,
+        "dy_px": 56,
+        "texts": [
+          "Hofer Lukas",
+          "Musterstrasse 25a",
+          "5015 Erlinsbach SO"
+        ],
+        "key": "adr"
+      }
+    ],
+    "110/1": [
+      {
+        "op": "amounts",
+        "col": "main",
+        "values": {
+          "100": 74486,
+          "300": 78,
+          "400": 74564
+        }
+      },
+      {
+        "op": "amounts",
+        "values": {
+          "499": [
+            74564,
+            74564
+          ]
+        }
+      }
+    ],
+    "110/2": [
+      {
+        "op": "amounts",
+        "values": {
+          "500": [
+            8530,
+            7135
+          ],
+          "530": [
+            2400,
+            2400
+          ],
+          "540": [
+            2500,
+            1800
+          ],
+          "599": [
+            13430,
+            11335
+          ],
+          "600": [
+            74564,
+            74564
+          ],
+          "605": [
+            13430,
+            11335
+          ],
+          "609": [
+            61134,
+            63229
+          ],
+          "620": [
+            0,
+            0
+          ],
+          "629": [
+            61134,
+            63229
+          ],
+          "690": [
+            61134,
+            63229
+          ],
+          "699": [
+            61134,
+            63229
+          ]
+        }
+      },
+      {
+        "op": "amount",
+        "z": "530",
+        "col": "eff",
+        "value": 2400
+      }
+    ],
+    "110/3": [
+      {
+        "op": "amounts",
+        "col": "main",
+        "values": {
+          "700": 141852,
+          "730": 141,
+          "799": 141993,
+          "900": 141993,
+          "920": 60000,
+          "990": 81993,
+          "999": 81993
+        }
+      },
+      {
+        "op": "field",
+        "label": "Marke:",
+        "occ": 0,
+        "text": "Honda Civic",
+        "key": "marke"
+      },
+      {
+        "op": "field",
+        "label": "Kaufpreis:",
+        "occ": 0,
+        "text": "9'000",
+        "key": "preis"
+      },
+      {
+        "op": "field",
+        "label": "Anschaffungsjahr:",
+        "occ": 0,
+        "text": "2020",
+        "key": "jahr"
+      },
+      {
+        "op": "ort_datum",
+        "text": "Erlinsbach, 13.11.2026",
+        "key": "ortdatum"
+      },
+      {
+        "op": "signature",
+        "text": "LHofer",
+        "person_occ": 1,
+        "seed": 41
+      }
+    ],
+    "160/0": [
+      {
+        "op": "after_word",
+        "word": "PersID",
+        "text": "99000101",
+        "dx_px": 60,
+        "dy_px": -6,
+        "key": "wv_persid"
+      },
+      {
+        "op": "lines",
+        "x_px": 1365,
+        "y_px": 735,
+        "dy_px": 56,
+        "texts": [
+          "Hofer Lukas",
+          "Musterstrasse 25a",
+          "5015 Erlinsbach SO"
+        ],
+        "key": "wv_adr"
+      },
+      {
+        "op": "after_word",
+        "word": "Kt.",
+        "occ": 0,
+        "text": "SO",
+        "dx_px": 30,
+        "dy_px": -6,
+        "key": "wv_kt"
+      },
+      {
+        "op": "amounts",
+        "col": "main",
+        "values": {
+          "7000": 268704,
+          "7001": 15000,
+          "7009": 283704,
+          "7010": 141852,
+          "3001": 78,
+          "3009": 78
+        }
+      }
+    ],
+    "160/1": [
+      {
+        "op": "wv_rows",
+        "right_page": "160/2",
+        "key": "wv",
+        "rows": [
+          {
+            "bezeichnung": "Musterbank Privatkonto",
+            "steuerwert": 243,
+            "B": 10
+          },
+          {
+            "bezeichnung": "Musterbank Sparkonto 1",
+            "steuerwert": 7783,
+            "B": 55
+          },
+          {
+            "bezeichnung": "Musterbank Sparkonto 2",
+            "steuerwert": 1055,
+            "B": 7
+          },
+          {
+            "bezeichnung": "Musterbank Sparkonto 3",
+            "steuerwert": 809,
+            "B": 6
+          },
+          {
+            "nennwert": 50,
+            "bezeichnung": "Bitcoin Cash (BCH)",
+            "steuerwert": 23529,
+            "B": 0
+          },
+          {
+            "nennwert": 500,
+            "bezeichnung": "Bitcoin Cash (BCH)",
+            "steuerwert": 235285,
+            "B": 0
+          }
+        ]
+      }
+    ],
+    "160/2": [
+      {
+        "op": "wv_total",
+        "z": "7020",
+        "column": "steuerwert",
+        "value": 268704,
+        "key": "wv_7020"
+      },
+      {
+        "op": "wv_total",
+        "z": "3016",
+        "column": "B",
+        "value": 78,
+        "key": "wv_3016"
+      }
+    ],
+    "160/3": [
+      {
+        "op": "ort_datum",
+        "text": "Erlinsbach, 13.11.2026",
+        "key": "wv_ortdatum"
+      },
+      {
+        "op": "signature",
+        "text": "LHofer",
+        "person_occ": 0,
+        "seed": 42
+      }
+    ],
+    "130/0": [
+      {
+        "op": "field",
+        "label": "Name",
+        "text": "Hofer",
+        "key": "b_name"
+      },
+      {
+        "op": "field",
+        "label": "Vorname",
+        "text": "Lukas",
+        "key": "b_vorname"
+      },
+      {
+        "op": "field",
+        "label": "Strasse",
+        "text": "Musterstrasse 25a",
+        "key": "b_strasse"
+      },
+      {
+        "op": "field",
+        "label": "Ort",
+        "text": "5015 Erlinsbach SO",
+        "key": "b_ort"
+      },
+      {
+        "op": "comb_row",
+        "y_px": 540,
+        "field": 0,
+        "text": "100",
+        "align": "right",
+        "size": "small",
+        "key": "pensum"
+      },
+      {
+        "op": "after_word",
+        "word": "Verkehrsmittel",
+        "text": "Basel",
+        "dx_px": 45,
+        "dy_px": -7,
+        "key": "abo"
+      },
+      {
+        "op": "amounts",
+        "values": {
+          "5000": [
+            3995,
+            3995
+          ],
+          "5001": [
+            700,
+            700
+          ],
+          "5009": [
+            4695,
+            3300
+          ],
+          "5010": [
+            1600,
+            1600
+          ],
+          "5040": [
+            2235,
+            2235
+          ],
+          "5049": [
+            8530,
+            7135
+          ]
+        }
+      }
+    ],
+    "137/0": [
+      {
+        "op": "field",
+        "label": "Name",
+        "occ": 0,
+        "text": "Hofer",
+        "key": "v_name"
+      },
+      {
+        "op": "field",
+        "label": "Vorname",
+        "occ": 0,
+        "text": "Lukas",
+        "key": "v_vorname"
+      },
+      {
+        "op": "amounts",
+        "col": "main",
+        "values": {
+          "5401": 4935,
+          "5404": 78,
+          "5409": 5013,
+          "5419": 5013
+        }
+      },
+      {
+        "op": "check",
+        "label": "Ja",
+        "key": "v_ja"
+      },
+      {
+        "op": "amounts",
+        "values": {
+          "5421": [
+            2500,
+            1800
+          ],
+          "5429": [
+            2500,
+            1800
+          ],
+          "5499": [
+            2500,
+            1800
+          ]
+        }
+      }
+    ],
+    "190/0": [
+      {
+        "op": "field",
+        "label": "Name",
+        "occ": 0,
+        "text": "Hofer",
+        "key": "bh_name"
+      },
+      {
+        "op": "field",
+        "label": "Vorname",
+        "occ": 0,
+        "text": "Lukas",
+        "key": "bh_vorname"
+      }
+    ],
+    "190/1": [
+      {
+        "op": "field",
+        "label": "Name",
+        "occ": 0,
+        "text": "Hofer",
+        "key": "k_name"
+      },
+      {
+        "op": "field",
+        "label": "Vorname",
+        "occ": 0,
+        "text": "Lukas",
+        "key": "k_vorname"
+      },
+      {
+        "op": "field_left_of_z",
+        "z": "6200",
+        "text": "KK Kostenabrechnung",
+        "key": "k_6200"
+      },
+      {
+        "op": "amounts",
+        "col": "main",
+        "values": {
+          "6200": 2985,
+          "6209": 2985,
+          "6220": 2985,
+          "6229": 2985
+        }
+      },
+      {
+        "op": "amounts",
+        "values": {
+          "6230": [
+            2985,
+            2985
+          ],
+          "6235": [
+            3057,
+            3161
+          ],
+          "6239": [
+            0,
+            0
+          ]
+        }
+      }
+    ]
+  }
+}
